@@ -1,6 +1,6 @@
 Here is what IE’s conditional comments look like in HTML. Notice the tricks played
 with the closing delimiter of HTML comments:
-<!--[if IE 6]>
+**<!--[if IE 6]>**
 This content is actually inside an HTML comment.
 It will only be displayed in IE 6.
 <![endif]-->
